@@ -1,0 +1,38 @@
+title: "The Time Under Tension System"
+subtitle: "Strength development and cardiovascular conditioning"
+abstract: >-
+  The Time Under Tension (TuT) system measures resistance training in seconds under load.
+  For each set, the athlete records only the load and the time spent controlling it. The athlete
+  takes approximately 3–5 seconds in each direction, allowing the pace to vary as leverage and
+  fatigue change. A typical working set lasts 10–20 seconds. When fatigue limits control, the
+  athlete reduces the resistance and resumes the exercise. These successive reductions form an
+  immediate inverse pyramid. The duration of the exercise varies with the athlete’s capacity to
+  sustain tension across the descending loads. When the athlete sustains a load for 30 seconds or
+  more in a single set, the next step is to increase that load. The same attention to where effort
+  becomes difficult guides exercise selection, the sequence of strength and conditioning work, and
+  recovery.
+keywords:
+  - time under tension
+  - resistance training
+  - strength and conditioning
+  - immediate inverse pyramid
+  - drop sets
+  - cardiovascular conditioning
+  - breathing rhythm
+  - recovery and progression
+one_sentence_thesis: >-
+  The Time Under Tension system prescribes resistance training in seconds under load, pairing an
+  immediate inverse pyramid of descending loads with a 30-second single-set progression rule so
+  that strength work precedes cardiovascular endurance in each session.
+slug: "time-under-tension-paper"
+title_slug: "The_Time_Under_Tension_System"
+date_published: "2026-12-30"
+version: "v1.0.0"
+doi: "10.5281/zenodo.25810307"
+author:
+  name: "Parish Wolfe"
+  family: "Wolfe"
+  given: "Parish"
+  orcid: "0009-0001-6178-0720"
+  github: "https://github.com/parishwolfe"
+license: "CC-BY-4.0"
